@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" 
+      fx:controller="smartclinic.controller.PasienController" style="-fx-padding:20;">
+    <Label text="DATA PASIEN" style="-fx-font-size:24px; -fx-font-weight:bold;" />
+    <TableView fx:id="tablePasien">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colNama" text="Nama" prefWidth="200"/>
+        </columns>
+    </TableView>
+</VBox>
